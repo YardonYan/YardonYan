@@ -95,13 +95,25 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/YardonYan/ui-design-skills">
+    <img src="./assets/works/ui-design-skills.svg" width="700" alt="ui-design-skills">
+  </a>
+</p>
+
+<p align="center">
+<b>Ⅶ · ui-design-skills</b><br>
+<sub>说清要做什么产品，仓库自己判断该读哪几份技能。七十余件工具收成一个入口，不用记名字。</sub><br>
+<sub><i>Say what you are building and the repository decides which skills to read. Seventy-odd tools behind one entry, no names to memorise.</i></sub>
+</p>
+
+<p align="center">
   <a href="https://glimmerai.top">
     <img src="./assets/works/off-site.svg" width="700" alt="馆外 Off-site">
   </a>
 </p>
 
 <p align="center">
-<b>Ⅶ · 馆外 Off-site</b><br>
+<b>Ⅷ · 馆外 Off-site</b><br>
 <sub>五个在公网跑着的实验：文档检索问答、多智能体协作、代码体检、项目助手、参数调参台。</sub><br>
 <sub><i>Five experiments running in public: retrieval, multi-agent collaboration, code checkup, a project assistant, a tuning bench.</i></sub>
 </p>
@@ -113,7 +125,7 @@
 </p>
 
 <p align="center">
-<b>Ⅷ · office-ai-workflow</b><br>
+<b>Ⅸ · office-ai-workflow</b><br>
 <sub>办公工作流的设计与实现：七步，从定义任务到复核交付。也教你改造现有的流程，并把流程写成别人能用的文档。</sub><br>
 <sub><i>Design an office pipeline and run it: seven steps from framing the task to reviewing the output, plus how to rework what you already do and write it down for others.</i></sub>
 </p>
@@ -125,7 +137,7 @@
 </p>
 
 <p align="center">
-<b>Ⅸ · dsh-plugin-netease-lyrics</b><br>
+<b>Ⅹ · dsh-plugin-netease-lyrics</b><br>
 <sub>网易云在放什么，DSH 状态行右边就接一句。同字体、同字号、同颜色——看起来只是那句话有点长。</sub><br>
 <sub><i>Whatever the player is playing, one line joins the DSH status text. Same font, same size, same colour: it merely looks like a longer sentence.</i></sub>
 </p>
